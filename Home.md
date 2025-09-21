@@ -1,5 +1,3 @@
-<img width="1080" height="200" alt="BrightCity-TechToZero" src="https://github.com/user-attachments/assets/8cbc3e13-d717-4dad-b3de-35b032cb4bdc" />
-
 ## Bem vindo a Wiki base dos repositórios
 
 Nossa wiki contém diretrizes essenciais para desenvolvimento:
