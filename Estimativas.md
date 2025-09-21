@@ -1,10 +1,6 @@
-# 4. Estimativas
+# Estimativas
 
-## 4.1. Lógica Geral
-
-As estimativas são fundamentais para planejamento eficaz de sprints e releases. Utilizamos uma abordagem direciona o calculo dos story points com um range de horas estimadas, que leva em conta o conhecimento e bagagem de cada desenvolvedor.
-
-## 4.2. Guideline do Sistema de Story Points
+## Guideline do Sistema de Story Points
 
 | # Story Points | Definition          | Description                                                                                                                                                                                                                                                                                                                                                                             | # FP estimados | Esforço estimado |
 |----------------|---------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|------------------|
